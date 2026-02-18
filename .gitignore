@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.venv/
+local_env/
+venv/
+ENV/
+
+# Build and Distribution
+build/
+dist/
+*.spec
+
+# Data Files
+*.csv
+!sample_layout.csv
+
+# OS generated files
+.DS_Store
+.directory
